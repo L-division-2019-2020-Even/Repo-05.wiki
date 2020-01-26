@@ -69,6 +69,12 @@ _Step 1_: Prepare a list of design functions
 |6.|Play music
 
 ## 2.2 Function tree
+![Function Chart](https://user-images.githubusercontent.com/60101941/73139585-6eb6cd00-4095-11ea-8689-cbf7d2b172c9.png)
+
+## 2.4 Establishing Means – Morphological Chart
+![Morpho image](https://user-images.githubusercontent.com/60101941/73139521-d15b9900-4094-11ea-9f99-8552b3b323f5.png)
+
+
 
 
 

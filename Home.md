@@ -3,7 +3,7 @@
 ### Need statement:
  Jayanthi electronics is into the business of producing indoor decoratives.Customer survey report of the company shows that people get more attracted towards decoratives that have intricate moving mechanisms and displays different patterns of light and colour.
 
-# 1.1 Question and answer
+## 1.1 Question and answer
 | Question|Answer|objective/function/objective|
 |---|---|---
 1)What is the dimension of the cube?|The cube is of 15 X 15 X 15 cubic centimeters|Constraint
@@ -17,7 +17,7 @@
 9)What is basis on which the light flickers?|It changes according to intensity of sound and with changing temperature.|Function
 10)Is there any provision to know about the temperature?|We can know about the temperature as there is a display screen|Function
 
-# 1.2 Basic survey and requirements
+## 1.2 Basic survey and requirements
 |Observation from survey|Requirements|
 |---|---
 1.Weight of the product|It should be light weight and easy to carry.
@@ -26,7 +26,7 @@
 4.Materials to be used|Material should be light weight and non toxic. 
 5.Safety|The product should be non-flammable and there should not be any leakage of current.
 
-# 1.3 Identifying Client's Objectives
+## 1.3 Identifying Client's Objectives
 _Step 1_: Prepare a list of design objectives
 
  |Sl.No|Objective
@@ -36,16 +36,7 @@ _Step 1_: Prepare a list of design objectives
  3.|It should be attractive.
  4.|The clarity of sound must be good.
 
-# 1.5 Establish Functions
-_Step 1_: Prepare a list of design functions
- 
-|Sl.No|Function
- |---|---
- 1.|It detects the surrounding temperature and displays it.
- 2.|When there is movement above the cube for 1 seconds light flickers according to temperature and when there is movement above cube for 3 sec music begins to play.
- 3.|
-
-# 1.4 Identify constraints
+## 1.4 Identify constraints
 _Step 1_: Prepare a list of design constraints
 
 |Sl.No|Constraints
@@ -54,6 +45,32 @@ _Step 1_: Prepare a list of design constraints
 2.|Dimensions 15 cubic centimeter.
 3.|Cost of the product must be within Rs 2000.
 4.|The product must work for 3 long hours continuously.
+
+## 1.5 Establish Functions
+_Step 1_: Prepare a list of design functions
+ 
+|Sl.No|Function
+ |---|---
+ 1.|It detects the surrounding temperature and displays it.
+ 2.|When there is movement above the cube for 1 seconds light flickers according to temperature and when there is movement above cube for 3 sec music begins to play.
+ 3.|
+
+
+# 2. Conceptual Design and Product Architecture
+## 2.1 Establishing Functions
+
+|Sl.No|Functions
+|---|---|
+|1.|Sense Motion
+|2.|Sense Temperature
+|3.|Sense Sound
+|4.|Display Temperature
+|5.|Take input to play music
+|6.|Play music
+
+## 2.2 Function tree
+
+
 
 
 

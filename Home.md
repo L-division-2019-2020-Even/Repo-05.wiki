@@ -47,6 +47,7 @@ _Step 1_: Prepare a list of design functions
 
 # 1.4 Identify constraints
 _Step 1_: Prepare a list of design constraints
+
 |Sl.No|Constraints
 |---|---
 1.|Machine should be less weighted.

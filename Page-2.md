@@ -6,7 +6,7 @@
 ## 1.1 Question and answer
 | Question|Answer|objective/function/objective|
 |---|---|---
-1)What is the dimension of the cube?|The cube is of 15 X 15 X 15 cubic centimeters|Constraint
+1)What is the dimension of the product?|Product is of 20 cubic centimeters|Constraint
 2)Is the product automatic or manual?|The product is semi-automatic|Objective
 3)Is the product portable or not?|It's portable|Constraint
 4)What is the battery life of the product?|3 hours|Constraint
@@ -22,7 +22,7 @@
 |---|---
 1.Weight of the product|It should be light weight and easy to carry.
 2.compatibility|It should easily fit in small and tight places.
-3.Cost|It ranges between Rs 1500 to  Rs 20000.
+3.Cost|It ranges between Rs 1500 to  Rs 2000.
 4.Materials to be used|Material should be light weight and non toxic. 
 5.Safety|The product should be non-flammable and there should not be any leakage of current.
 
@@ -42,7 +42,7 @@ _Step 1_: Prepare a list of design constraints
 |Sl.No|Constraints
 |---|---
 1.|Machine should be less weighted.
-2.|Dimensions 15 cubic centimeter.
+2.|Dimensions 20 cubic centimeter.
 3.|Cost of the product must be within Rs 2000.
 4.|The product must work for 3 long hours continuously.
 

@@ -33,9 +33,9 @@ Yes,below are some of the DIY projects we have gone through.
 |1.|PIR Sensor|PIR are fundamentally made of a pyro electric sensor, which can detect levels of infrared radiation.
 |2.|Sound Sensor Module|The sound sensor module provides an easy way to detect sound and is generally used for detecting sound intensity. When the sensor detects a sound, it processes an output signal voltage which is sent to a microcontroller then performs necessary processing.
 |3.|Temperature Sensing Module|Detects temperature and outputs digital and analog signal. The digital signal can have a trigger level. LED's indicate power and output signal.
-|3.|Audio Board|It takes the input from any input source, amplifies it and outputs using speaker.|
-|4.|Bluetooth Module|Bluetooth works by the simple principle of sending and receiving data in the form of radio waves.
-|5.|Speaker|It is a basic device which takes input from any sound module and outputs it in the form of sound.
+|4.|Audio Board|It takes the input from any input source, amplifies it and outputs using speaker.|
+|5.|Bluetooth Module|Bluetooth works by the simple principle of sending and receiving data in the form of radio waves.
+|6.|Speaker|It is a basic device which takes input from any sound module and outputs it in the form of sound.
 
 
 
@@ -75,6 +75,21 @@ This is a light cube which will change color accordingly with surrounding sounds
      1. The sounds will be picked by the microphone module and fed to the Arduino analog input.
      2. Then using the received analog values we will change the colors of the LEDs randomly.
 ***
+
+## Cost Estimation
+
+|Sl.no|Component|Price|
+|---|---|---|
+|1.|PIR Sensor|70-100
+|2.|Sound Sensor Module|80-100|
+|3.|Temperature Sensing Module|90-110|
+|4.|Audio Board|50-90|
+|5.|Bluetooth Module|200-300|
+|6.|Speaker|40-80|
+|7.|Display|200-250|
+
+
+
 
 ## References:
 * https://www.electronicshub.org/music-player-using-arduino/ 

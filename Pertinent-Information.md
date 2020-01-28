@@ -8,7 +8,7 @@
 * Electronics Hub
 
 ***
-3. Have you gone through any DIY projects?
+2. Have you gone through any DIY projects?
 Yes,below are some of the DIY projects we have gone through.
 
 * https://www.electronicshub.org/music-player-using-arduino/  
@@ -26,7 +26,7 @@ Yes,below are some of the DIY projects we have gone through.
 * https://create.arduino.cc/projecthub/electropeak/pir-motion-sensor-how-to-use-pirs-w-arduino-raspberry-pi-18d7fa
                       PIR modules have a passive infrared sensor that detects the occupancy and movement from the infrared radiated from human body. We can even use this as a switch.
 ***
-4.	What all components & sub-components do you feel are needed for your project? List out each component with details you have found out (details can include working principle, constructions, interaction aspects).
+3.	What all components & sub-components do you feel are needed for your project? List out each component with details you have found out (details can include working principle, constructions, interaction aspects).
 
 |Sl.No|Components Used|Working/Principle|
 |---|---|---|
@@ -40,8 +40,8 @@ Yes,below are some of the DIY projects we have gone through.
 
 
 ***
-6. What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
-* 
+4. What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
+* https://create.arduino.cc/projecthub/tyjoh_tech/freeform-snowflake-dc34a8
 ![snow flake](https://user-images.githubusercontent.com/60101941/73284700-f548e700-421a-11ea-89c2-99631388580c.png)
 
 The snowflake is driven by an Arduino Nano. There are 12 individually controllable LEDs and 6 pairs of controllable LEDs making a total of 18 individual pwm channels. I have programmed 4 different animations that can be tuned by various parameters including background and foreground brightness and animation speed.
@@ -50,22 +50,23 @@ The 3D printed base is intended to provide a nice way to hold the piece in a way
 
 
 
-* 
+* https://heliostouch.com/collections/bundles-warm-white
 ![modular](https://user-images.githubusercontent.com/60101941/73285322-d860e380-421b-11ea-8872-c92a7781c401.png)
 
 Helios is a modular touch screen wall light. This design allows the user to effectively swipe where they want or need light, turning the walls into a canvas for illumination using their hand as the brush.This product provides the opportunity for a lighting solution that is specific to each and every environment.
 
-* 
+*  https://www.youtube.com/watch?v=bZZby3jp4KY
 ![sound based](https://user-images.githubusercontent.com/60101941/73286851-4908ff80-421e-11ea-8add-0af66d1123f7.png)
 
 This product is a simple led strip connected with sound sensor and programmed to flicker light according to the intensity of surrounding sound. 
 
-* 
+*  https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwin2L6W7abnAhVNyDgGHZCvDboQjRx6BAgBEAQ&url=https%3A%2F%2Fchristmas.365greetings.com%2Fchristmas-holidays%2Ffibre-optic-christmas-decorations.html&psig=AOvVaw05IMpJOYhfuObH125G4Im5&ust=1580320072121086
+
 ![optic fibre](https://user-images.githubusercontent.com/60101941/73286275-49ed6180-421d-11ea-8fba-79e3fde0b571.png)
 
 Optical-fiber lamps are used for illumination in decorative applications, including signs, art, toys and artificial Christmas trees. Optical fiber is an intrinsic part of the light-transmitting concrete building product LiTraCon.
 
-* 
+* https://create.arduino.cc/projecthub/najad/reactive-sound-color-changing-cube-fdf705
 ![cube](https://user-images.githubusercontent.com/60101941/73287546-668a9900-421f-11ea-9b93-2635e9f10888.png)
 
 This is a light cube which will change color accordingly with surrounding sounds. This work is featured in Hackspace mag.
@@ -76,22 +77,24 @@ This is a light cube which will change color accordingly with surrounding sounds
      2. Then using the received analog values we will change the colors of the LEDs randomly.
 ***
 
-## Cost Estimation
+## 5. Cost Estimation
 
 |Sl.no|Component|Price|
 |---|---|---|
-|1.|PIR Sensor|70-100
-|2.|Sound Sensor Module|80-100|
-|3.|Temperature Sensing Module|90-110|
-|4.|Audio Board|50-90|
-|5.|Bluetooth Module|200-300|
-|6.|Speaker|40-80|
-|7.|Display|200-250|
+|1.|PIR Sensor|100
+|2.|Sound Sensor Module|100|
+|3.|Temperature Sensing Module|110|
+|4.|Audio Board|90|
+|5.|Bluetooth Module|200|
+|6.|Speaker|80|
+|7.|Display|250|
+|8.|Other Components|200
+|9.|Arudino Mega 2560|650|
+| |Total|1780
 
 
 
-
-## References:
+## 6. References:
 * https://www.electronicshub.org/music-player-using-arduino/ 
 * https://www.youtube.com/watch?v=KlEocSknPoo  
 * https://www.youtube.com/watch?v=pcpxCOo_8js 

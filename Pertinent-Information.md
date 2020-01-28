@@ -64,3 +64,25 @@ This product is a simple led strip connected with sound sensor and programmed to
 ![optic fibre](https://user-images.githubusercontent.com/60101941/73286275-49ed6180-421d-11ea-8fba-79e3fde0b571.png)
 
 Optical-fiber lamps are used for illumination in decorative applications, including signs, art, toys and artificial Christmas trees. Optical fiber is an intrinsic part of the light-transmitting concrete building product LiTraCon.
+
+* 
+![cube](https://user-images.githubusercontent.com/60101941/73287546-668a9900-421f-11ea-9b93-2635e9f10888.png)
+
+This is a light cube which will change color accordingly with surrounding sounds. This work is featured in Hackspace mag.
+
+ Working
+
+     1. The sounds will be picked by the microphone module and fed to the Arduino analog input.
+     2. Then using the received analog values we will change the colors of the LEDs randomly.
+***
+
+## References:
+* https://www.electronicshub.org/music-player-using-arduino/ 
+* https://www.youtube.com/watch?v=KlEocSknPoo  
+* https://www.youtube.com/watch?v=pcpxCOo_8js 
+* https://www.instructables.com/id/Music-Reactive-LED-Arduino-Sound-Sensor-Tutorial-i/
+* https://create.arduino.cc/projecthub/electropeak/pir-motion-sensor-how-to-use-pirs-w-arduino-raspberry-pi-18d7fa
+* https://www.youtube.com/watch?v=XoMP9PrHlis&t=399s
+* https://www.youtube.com/watch?v=OogldLc9uYc
+* https://create.arduino.cc/projecthub/najad/reactive-sound-color-changing-cube-fdf705
+* https://heliostouch.com/collections/bundles-warm-white

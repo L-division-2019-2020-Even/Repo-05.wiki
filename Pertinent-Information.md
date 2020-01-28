@@ -41,4 +41,26 @@ Yes,below are some of the DIY projects we have gone through.
 
 ***
 6. What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
-* [Snow Flake](https://github.com/L-division-2019-2020-Even/Repo-05/blob/master/snow%20flake.jfif)
+* 
+![snow flake](https://user-images.githubusercontent.com/60101941/73284700-f548e700-421a-11ea-89c2-99631388580c.png)
+
+The snowflake is driven by an Arduino Nano. There are 12 individually controllable LEDs and 6 pairs of controllable LEDs making a total of 18 individual pwm channels. I have programmed 4 different animations that can be tuned by various parameters including background and foreground brightness and animation speed.
+
+The 3D printed base is intended to provide a nice way to hold the piece in a way to expose as much of the circuitry as possible only hiding the Arduino Nano and the connections to the pins underneath.
+
+
+
+* 
+![modular](https://user-images.githubusercontent.com/60101941/73285322-d860e380-421b-11ea-8872-c92a7781c401.png)
+
+Helios is a modular touch screen wall light. This design allows the user to effectively swipe where they want or need light, turning the walls into a canvas for illumination using their hand as the brush.This product provides the opportunity for a lighting solution that is specific to each and every environment.
+
+* 
+![sound based](https://user-images.githubusercontent.com/60101941/73286851-4908ff80-421e-11ea-8add-0af66d1123f7.png)
+
+This product is a simple led strip connected with sound sensor and programmed to flicker light according to the intensity of surrounding sound. 
+
+* 
+![optic fibre](https://user-images.githubusercontent.com/60101941/73286275-49ed6180-421d-11ea-8fba-79e3fde0b571.png)
+
+Optical-fiber lamps are used for illumination in decorative applications, including signs, art, toys and artificial Christmas trees. Optical fiber is an intrinsic part of the light-transmitting concrete building product LiTraCon.

@@ -1,15 +1,17 @@
 # Gathering Pertinent Information 
 
-1. What kind of information sources are to be searched?
+# 1. Information sources
 
 * YouTube
-* Quora
+* www.Quora.com
 * Arudino Project Hub
-* Electronics Hub
+* www.electronics Hub
+* www.Elprous.com
+* www.DIY.engineering.com
+* www.electronicsfree.com
 
 ***
-2. Have you gone through any DIY projects?
-Yes,below are some of the DIY projects we have gone through.
+# 2.DIY projects.
 
 * https://www.electronicshub.org/music-player-using-arduino/  
                      This is a Music Player made using Arduino and a Micro SD Card Reader / Module. Using this project, you can play audio files (of specific format) that are stored on a microSD Card using Arduino Uno or Mega.
@@ -26,7 +28,7 @@ Yes,below are some of the DIY projects we have gone through.
 * https://create.arduino.cc/projecthub/electropeak/pir-motion-sensor-how-to-use-pirs-w-arduino-raspberry-pi-18d7fa
                       PIR modules have a passive infrared sensor that detects the occupancy and movement from the infrared radiated from human body. We can even use this as a switch.
 ***
-3.	What all components & sub-components do you feel are needed for your project? List out each component with details you have found out (details can include working principle, constructions, interaction aspects).
+# 3.General components used in decorative products.
 
 |Sl.No|Components Used|Working/Principle|
 |---|---|---|
@@ -40,7 +42,7 @@ Yes,below are some of the DIY projects we have gone through.
 
 
 ***
-4. What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
+# 4.Available decorative items(Existing)
 * https://create.arduino.cc/projecthub/tyjoh_tech/freeform-snowflake-dc34a8
 ![snow flake](https://user-images.githubusercontent.com/60101941/73284700-f548e700-421a-11ea-89c2-99631388580c.png)
 

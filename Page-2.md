@@ -35,6 +35,8 @@ _Step 1_: Prepare a list of design objectives
  2.| The product should be safe to work with i.e there should not be any leakage of current from it.
  3.|It should be attractive.
  4.|The clarity of sound must be good.
+### Problem Definition 1.1 :
+Design a decorative product which is portable,user friendly, must be attractive and works efficiently.
 
 ## 1.4 Identify constraints
 _Step 1_: Prepare a list of design constraints
@@ -45,6 +47,8 @@ _Step 1_: Prepare a list of design constraints
 2.|Dimensions 20 cubic centimeter.
 3.|Cost of the product must be within Rs 2000.
 4.|The product must work for 3 long hours continuously.
+### Problem Definition 1.2 :
+Design a decorative product which is portable,user friendly, must be attractive and works efficiently.It should be light weighted, cost should not exceed 2000Rs. The product should not exceed the volume of 20 cubic cm and should work continuously for 3 hours.
 
 ## 1.5 Establish Functions
 _Step 1_: Prepare a list of design functions
@@ -52,9 +56,11 @@ _Step 1_: Prepare a list of design functions
 |Sl.No|Function
  |---|---
  1.|It detects the surrounding temperature and displays it.
- 2.|When there is movement above the cube for 1 seconds light flickers according to temperature and when there is movement above cube for 3 sec music begins to play.
- 3.|
-
+ 2.|If motion is for 3sec then music player starts.
+ 3.|Flicker the light according to the surrounding sound.
+ 4.|Indicate temperature of surrounding using different colors of LED.
+### Problem Definition 1.3 :
+Design a decorative product which is portable,user friendly, must be attractive and works efficiently.It should be light weighted, cost should not exceed 2000 Rs. The product should not exceed the volume of 20 cubic cm and should work continuously for 3 hours.The product must sense surrounding temperature, display it and indicate using LED. It should start the music player when there is motion for 3sec. It should also flicker the light according to the surrounding sound. 
 
 # 2. Conceptual Design and Product Architecture
 ## 2.1 Establishing Functions
@@ -67,6 +73,7 @@ _Step 1_: Prepare a list of design functions
 |4.|Display Temperature
 |5.|Take input to play music
 |6.|Play music
+
 
 ## 2.2 Function tree
 ![Function Chart](https://user-images.githubusercontent.com/60101941/73291688-b0c34880-4226-11ea-8a24-dfc32f4155f9.png)

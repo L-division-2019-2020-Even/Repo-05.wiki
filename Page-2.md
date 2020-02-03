@@ -77,11 +77,13 @@ Design a decorative product which is portable,user friendly, must be attractive 
 
 
 ## 2.2 Function tree
-![Picture1](https://user-images.githubusercontent.com/60101941/73632127-eaf67500-4680-11ea-9248-eade784cd100.png)
+![Picture1](https://user-images.githubusercontent.com/60101941/73632261-30b33d80-4681-11ea-8cbc-ef05850bdc90.png)
+
 
 
 ## 2.4 Establishing Means – Morphological Chart
-![Morpho image](https://user-images.githubusercontent.com/60101941/73139521-d15b9900-4094-11ea-9f99-8552b3b323f5.png)
+![Picture5](https://user-images.githubusercontent.com/60101941/73632829-f6e33680-4682-11ea-8e67-1da3b2cc37ab.png)
+
 
 
 ***

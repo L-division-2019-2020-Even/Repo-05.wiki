@@ -22,19 +22,22 @@
 ## 2.5 Concept Generation
 2.5.1 Concept 1
 
-![concept 1](https://user-images.githubusercontent.com/60125812/73638738-023d5e80-4691-11ea-96d3-d2506fc59aef.jpg)
+![20200203_143458](https://user-images.githubusercontent.com/60125812/73639873-3a45a100-4693-11ea-96fd-e99ed0a3eee2.jpg)
+
 
 2.5.2 Concept 2
 
-![concept 2](https://user-images.githubusercontent.com/60125812/73638787-17b28880-4691-11ea-9317-aff43760a0bd.jpg)
+![20200203_143537](https://user-images.githubusercontent.com/60125812/73639693-d91dcd80-4692-11ea-93fe-cdc122a8c9e8.jpg)
+
 
 2.5.3 Concept 3
 
-![concept 3](https://user-images.githubusercontent.com/60125812/73638844-28fb9500-4691-11ea-875b-1ad082073648.jpg)
+![20200203_143638](https://user-images.githubusercontent.com/60125812/73639723-e6d35300-4692-11ea-8aa4-622908acf40f.jpg)
+
 
 2.5.4 Concept 4
 
-![concept 4](https://user-images.githubusercontent.com/60125812/73638876-3b75ce80-4691-11ea-9637-6c83828cd0ac.jpg)
+![20200203_143359](https://user-images.githubusercontent.com/60125812/73639625-bab7d200-4692-11ea-91a6-695fe716dfd9.jpg)
 
 
 

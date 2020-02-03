@@ -34,7 +34,8 @@ _Step 1_: Prepare a list of design objectives
  1.| The product must be portable.
  2.| The product should be safe to work with i.e there should not be any leakage of current from it.
  3.|It should be attractive.
- 4.|The clarity of sound must be good.
+ 4.|The clarity of sound must be good(music player).
+ 5.|The product must be efficient.
 ### Problem Definition 1.1 :
 Design a decorative product which is portable,user friendly, must be attractive and works efficiently.
 
@@ -84,6 +85,65 @@ Design a decorative product which is portable,user friendly, must be attractive 
 
 
 ***
+# 2.6 Concept Selection
+
+# 2.6.1 Weightage to objective
+
+|sl.no|Objectives|Weightages
+|---|---|---
+1.|Portability|8
+2.|cost|7
+3.|Aesthetics |9
+4.|user-friendly|5
+5.|Music player|6
+
+# 2.6.2 Pugh chart
+
+|objectives|concept-1|concept-2|concept-3|concept-4
+|---|---|---|---|---
+|Portability|++|Datum|-|-
+|cost|+|Datum|-|+
+|Aesthetics|+|Datum|+|-
+|User-friendly|++|Datum|-|+
+|Music player|+|Datum|+|-
+|+ score|  |  |  |  |
+|- score|  |  |  |  |
+|total|  |  |  |  |
+
+# 2.6.3 Justification
+
+|Concepts|objectives|Score given|Justification
+|---|---|---|---
+|concept 1|Portability|++|It is not fixed to wall or any support(can be moved) and is light in weight.
+|         |cost|+|Materials used are cheaper.
+|         |Aesthetics|+|The design is very attractive.
+|         |Efficiency|++|It works efficiently and is easy to operate.
+|         |Music player|+|The sound quality is good and clear.
+|concept 2|Portability|Datum|It is semi-portable and moderate in weight.
+|         |cost|Datum|It is cost effective(components used are bit cheaper).
+|         |Aesthetics|Datum|It has modest design
+|         |Efficiency|Datum|Due to its complex design it's working is not that efficient.
+|         |Music player|Datum|The sound played is louder.
+|concept 3|Portability|-|It is non-portable(fixed to wall).
+|         |cost|-|It is not cost efficient.
+|         |Aesthetics|+|It is attractive due to its intricate design.
+|         |Efficiency|-|It has slow response to music and motion(movement near it).
+|         |Music player|+|The sound played is clear.
+|concept 4|Portability|-|The size of the model is quite larger so it is difficult to move it from one place to another.
+|         |cost|-|It is cost efficient due to the materials used.
+|         |Aesthetics|+|The design used is simple and common.
+|         |Efficiency|-|It's response to the input is good and is efficient.
+|         |Music player|+|The sound quality is poor and low.
+
+
+
+
+
+
+
+
+
+
 
 
 

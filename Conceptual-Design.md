@@ -92,3 +92,9 @@
 |         |Aesthetics|+|The design used is simple and common.
 |         |Efficiency|-|It's response to the input is good and is efficient.
 |         |Music player|+|The sound quality is poor and low.
+
+
+## 2.6.4 Selected Design
+Concept 1
+
+![20200203_143458](https://user-images.githubusercontent.com/60125812/73639873-3a45a100-4693-11ea-96fd-e99ed0a3eee2.jpg)

@@ -2,13 +2,15 @@
 
 # 1. Information sources
 
-* YouTube
-* www.Quora.com
-* Arudino Project Hub
-* www.electronics Hub
-* www.Elprous.com
-* www.DIY.engineering.com
-* www.electronicsfree.com
+* https://www.electronicshub.org/music-player-using-arduino/ 
+* https://www.youtube.com/watch?v=KlEocSknPoo  
+* https://www.youtube.com/watch?v=pcpxCOo_8js 
+* https://www.instructables.com/id/Music-Reactive-LED-Arduino-Sound-Sensor-Tutorial-i/
+* https://create.arduino.cc/projecthub/electropeak/pir-motion-sensor-how-to-use-pirs-w-arduino-raspberry-pi-18d7fa
+* https://www.youtube.com/watch?v=XoMP9PrHlis&t=399s
+* https://www.youtube.com/watch?v=OogldLc9uYc
+* https://create.arduino.cc/projecthub/najad/reactive-sound-color-changing-cube-fdf705
+* https://heliostouch.com/collections/bundles-warm-white
 
 ***
 # 2.DIY projects.

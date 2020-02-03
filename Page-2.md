@@ -106,9 +106,9 @@ Design a decorative product which is portable,user friendly, must be attractive 
 |Aesthetics|+|Datum|+|-
 |User-friendly|++|Datum|-|+
 |Music player|+|Datum|+|-
-|+ score|  |  |  |  |
-|- score|  |  |  |  |
-|total|  |  |  |  |
+|+ score| +48 | 0 | +15 | +12 |
+|- score| 0 | 0 | -20  | -23 |
+|total| 48 |  0| -5 |-11  |
 
 # 2.6.3 Justification
 

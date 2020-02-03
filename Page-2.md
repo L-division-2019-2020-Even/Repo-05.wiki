@@ -59,7 +59,7 @@ _Step 1_: Prepare a list of design functions
  1.|It detects the surrounding temperature and displays it.
  2.|If motion is for 3sec then music player starts.
  3.|Flicker the light according to the surrounding sound.
- 4.|Indicate temperature of surrounding using different colors of LED.
+ 4.|Change LED colour according to user input.
 ### Problem Definition 1.3 :
 Design a decorative product which is portable,user friendly, must be attractive and works efficiently.It should be light weighted, cost should not exceed 2000 Rs. The product should not exceed the volume of 20 cubic cm and should work continuously for 3 hours.The product must sense surrounding temperature, display it and indicate using LED. It should start the music player when there is motion for 3sec. It should also flicker the light according to the surrounding sound. 
 
@@ -77,7 +77,7 @@ Design a decorative product which is portable,user friendly, must be attractive 
 
 
 ## 2.2 Function tree
-![Function Chart](https://user-images.githubusercontent.com/60101941/73291688-b0c34880-4226-11ea-8a24-dfc32f4155f9.png)
+![Picture1](https://user-images.githubusercontent.com/60101941/73632127-eaf67500-4680-11ea-9248-eade784cd100.png)
 
 
 ## 2.4 Establishing Means – Morphological Chart

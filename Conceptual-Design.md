@@ -14,6 +14,8 @@
 ## 2.2 Function tree
 ![Picture1](https://user-images.githubusercontent.com/60101941/73632261-30b33d80-4681-11ea-8cbc-ef05850bdc90.png)
 
+## 2.3 Functional  Clustering
+
 
 
 ## 2.4 Establishing Means – Morphological Chart

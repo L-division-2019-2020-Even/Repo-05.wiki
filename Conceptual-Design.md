@@ -19,12 +19,30 @@
 ## 2.4 Establishing Means – Morphological Chart
 ![Picture5](https://user-images.githubusercontent.com/60101941/73632829-f6e33680-4682-11ea-8e67-1da3b2cc37ab.png)
 
+## 2.5 Concept Generation
+2.5.1 Concept 1
+
+![concept 1](https://user-images.githubusercontent.com/60125812/73638738-023d5e80-4691-11ea-96d3-d2506fc59aef.jpg)
+
+2.5.2 Concept 2
+
+![concept 2](https://user-images.githubusercontent.com/60125812/73638787-17b28880-4691-11ea-9317-aff43760a0bd.jpg)
+
+2.5.3 Concept 3
+
+![concept 3](https://user-images.githubusercontent.com/60125812/73638844-28fb9500-4691-11ea-875b-1ad082073648.jpg)
+
+2.5.4 Concept 4
+
+![concept 4](https://user-images.githubusercontent.com/60125812/73638876-3b75ce80-4691-11ea-9637-6c83828cd0ac.jpg)
+
+
 
 
 ***
-# 2.6 Concept Selection
+## 2.6 Concept Selection
 
-# 2.6.1 Weightage to objective
+## 2.6.1 Weightage to objective
 
 |sl.no|Objectives|Weightages
 |---|---|---
@@ -34,7 +52,7 @@
 4.|user-friendly|5
 5.|Music player|6
 
-# 2.6.2 Pugh chart
+## 2.6.2 Pugh chart
 
 |objectives|concept-1|concept-2|concept-3|concept-4
 |---|---|---|---|---
@@ -47,7 +65,7 @@
 |- score| 0 | 0 | -20  | -23 |
 |total| 48 |  0| -5 |-11  |
 
-# 2.6.3 Justification
+## 2.6.3 Justification
 
 |Concepts|objectives|Score given|Justification
 |---|---|---|---

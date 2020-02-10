@@ -16,6 +16,12 @@
 
 ## 2.3 Functional  Clustering
 
+![function clustering](https://user-images.githubusercontent.com/60101941/74143744-6035ed00-4c21-11ea-90b3-0b1f3993c01e.png)
+# Sub Units Identified
+* Music Player
+* LED flickering
+* Temperature Display
+
 
 
 ## 2.4 Establishing Means – Morphological Chart

@@ -12,20 +12,23 @@
 
 
 ## 2.2 Function tree
-![Picture1](https://user-images.githubusercontent.com/60101941/73632261-30b33d80-4681-11ea-8cbc-ef05850bdc90.png)
+![Function Chart](https://user-images.githubusercontent.com/60101941/74403945-0adf2300-4e4f-11ea-9281-b89a9942161b.png)
+
 
 ## 2.3 Functional  Clustering
 
-![function clustering](https://user-images.githubusercontent.com/60101941/74143744-6035ed00-4c21-11ea-90b3-0b1f3993c01e.png)
+![function clustering](https://user-images.githubusercontent.com/60101941/74403953-14688b00-4e4f-11ea-807b-5be1fb70b62f.png)
+
 # Sub Units Identified
 * Music Player
 * LED flickering
 * Temperature Display
+* Rotate Product
 
 
 
 ## 2.4 Establishing Means – Morphological Chart
-![Picture5](https://user-images.githubusercontent.com/60101941/73632829-f6e33680-4682-11ea-8e67-1da3b2cc37ab.png)
+![Morpho image](https://user-images.githubusercontent.com/60101941/74404039-5eea0780-4e4f-11ea-8bdb-31d62a5c75e6.png)
 
 ## 2.5 Concept Generation
 2.5.1 Concept 1

@@ -18,6 +18,9 @@
 |14|Motor clamp|-|   |1|-
 
 
+## Electronic Circuit Diagram
+
+
 
 
 

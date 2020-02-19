@@ -1,6 +1,6 @@
 ## Bill of materials
 
-|Sl.no|Part name|Material which the part is made up of|Specifications of part|Quantity required|Fabrication process(if needed)|
+|Sl.no|Part name|Material from which the part is made up of|Specifications of part|Quantity required|Fabrication process(if needed)|
 |---|---|---|---|---|---|
 |1|Micro controller|Arduino Mega|AT2560|1|-
 |2|LED Display|-|TM-1637(42 X 24 X 12)mm|1|-

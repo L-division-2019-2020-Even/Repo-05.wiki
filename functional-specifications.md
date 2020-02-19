@@ -8,5 +8,6 @@ SL.no|Functions|Specifications|
 |3|Initiation of light(LDR Sensor)|The lights gets activated within 3 sec of action(user input)|
 |4|Display of temperature(LN-35)|Temperature within display screen should get changed within 2 sec (when subjected to any change).
 |5|Light flickering with surrounding sound|If volume of sound is < 35%(Slow flickering). If volume of sound is between 36% to 75% (Avg flickering).If volume of sound is above 75%(Fast flickering)
+|6|Rotation of product|The product rotates with 8 rpm constantly.                                   
  
                                              

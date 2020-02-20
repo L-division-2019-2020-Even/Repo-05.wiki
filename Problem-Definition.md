@@ -6,7 +6,7 @@
 ## 1.1 Question and answer
 | Question|Answer|objective/function/objective|
 |---|---|---
-1)What is the dimension of the product?|Product is of 20 cubic centimeters|Constraint
+1)What is the dimension of the product?|Product is of 30 cubic centimeters|Constraint
 2)Is the product automatic or manual?|The product is semi-automatic|Objective
 3)Is the product portable or not?|It's portable|Constraint
 4)What is the battery life of the product?|3 hours|Constraint
@@ -45,11 +45,11 @@ _Step 1_: Prepare a list of design constraints
 |Sl.No|Constraints
 |---|---
 1.|Machine should be less weighted.
-2.|Dimensions 20 cubic centimeter.
+2.|Dimensions 30 cubic centimeter.
 3.|Cost of the product must be within Rs 2000.
 4.|The product must work for 3 long hours continuously.
 ### Problem Definition 1.2 :
-Design a decorative product which is portable,user friendly, must be attractive and works efficiently.It should be light weighted, cost should not exceed 2000Rs. The product should not exceed the volume of 20 cubic cm and should work continuously for 3 hours.
+Design a decorative product which is portable,user friendly, must be attractive and works efficiently.It should be light weighted, cost should not exceed 2000Rs. The product should not exceed the volume of 30 cubic cm and should work continuously for 3 hours.
 
 ## 1.5 Establish Functions
 _Step 1_: Prepare a list of design functions

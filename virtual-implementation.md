@@ -7,15 +7,15 @@
 |3|PIR Sensor|-|HC-SR501|10|-
 |4|DC geared motor|-|12 V,8 RPM|1|-
 |5|Temperature Sensor|-|LM35|1|-
-|6|Sound Sensor|-|     |1|-
+|6|Sound Sensor|-| -  |1|-
 |7|Speaker|-|5 Watt   |1|-
-|8|LDR sensor|-|     |1|-
-|9|LED's|-|      |30|-
+|8|LDR sensor|-| - |1|-
+|9|LED's|-| 5 V |30|-
 |10|Foam sheet(for the design that is mounted at the top end of cylinder)|-|30 x 30 sq cm|1|Laser cutting
 |11|Acrylic sheet(for the middle part of cylinder)|Thickness(2 mm),30 x 30 sq cm|1|Bending and Laser cutting
 |12|Battery(Rechargeable)|-|9 V|1|-
 |13|Nylon Rod|-|20 mm|1|-
-|14|Motor clamp|-|   |1|-
+|14|Motor clamp|-| - |1|-
 
 
 ## Electronic Circuit Diagram

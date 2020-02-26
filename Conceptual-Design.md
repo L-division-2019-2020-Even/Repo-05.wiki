@@ -33,7 +33,8 @@
 ## 2.5 Concept Generation
 2.5.1 Concept 1
 
-![20200203_143458](https://user-images.githubusercontent.com/60125812/73639873-3a45a100-4693-11ea-96fd-e99ed0a3eee2.jpg)
+![image](https://user-images.githubusercontent.com/59824171/75318436-6ae2ba00-5890-11ea-8a58-f1f42098d060.png)
+
 
 
 2.5.2 Concept 2

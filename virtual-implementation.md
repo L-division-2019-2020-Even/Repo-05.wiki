@@ -24,6 +24,28 @@
 ## Flowchart
 ![image](https://user-images.githubusercontent.com/59824171/74880547-7403f080-5391-11ea-8ed4-996f3bc409b8.png)
 
+# Integration
+## Sub system 1:Play music(music player)
+|Interactions|Sub system:Flickering of light|Sub system:Display temperature|
+|---|---|---|
+|Data interaction|       |     |
+|Material interaction|  0   |  0 |
+|Spatial interaction|   1  |  0  |
+
+## Sub system 2:Flickering of light
+|Interactions|Sub system:Play music(music player)|Sub system:Display temperature|
+|---|---|---|
+|Data interaction|      |      |
+|Material interaction|  0   | 0  |
+|Spatial interaction|   1  |   1 |
+
+## Sub system 3:Display temperature
+|Interactions|Sub system:Play music(music player)|Sub system:Flickering of light|
+|---|---|---|
+|Data interaction|       |      |
+|Material interaction|  0   | 0  |
+|Spatial interaction|  0   |   1 |
+
 
 
 

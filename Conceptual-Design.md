@@ -23,7 +23,7 @@
 * Music Player
 * LED flickering
 * Temperature Display
-* Rotate Product
+
 
 
 

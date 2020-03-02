@@ -28,21 +28,21 @@
 ## Sub system 1:Play music(music player)
 |Interactions|Sub system:Flickering of light|Sub system:Display temperature|
 |---|---|---|
-|Data interaction|       |     |
+|Data interaction|    0  |  0   |
 |Material interaction|  0   |  0 |
 |Spatial interaction|   1  |  0  |
 
 ## Sub system 2:Flickering of light
 |Interactions|Sub system:Play music(music player)|Sub system:Display temperature|
 |---|---|---|
-|Data interaction|      |      |
+|Data interaction| 0    |  0   |
 |Material interaction|  0   | 0  |
 |Spatial interaction|   1  |   1 |
 
 ## Sub system 3:Display temperature
 |Interactions|Sub system:Play music(music player)|Sub system:Flickering of light|
 |---|---|---|
-|Data interaction|       |      |
+|Data interaction|   0   | 0     |
 |Material interaction|  0   | 0  |
 |Spatial interaction|  0   |   1 |
 

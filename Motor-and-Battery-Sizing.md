@@ -1,5 +1,5 @@
 # Motor Sizing
-  * Forcwe being applied to the motor is vertical  
+  * Force being applied to the motor is vertical  
   * Force= weight * g
   * Torque = Force * radius
   * Approximate weight = 800gram

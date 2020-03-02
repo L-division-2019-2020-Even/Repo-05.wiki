@@ -22,7 +22,8 @@
 ![image](https://user-images.githubusercontent.com/59824171/74873644-9859d000-5385-11ea-8a0c-d3fc2743cf13.png)
 
 ## Flowchart
-![image](https://user-images.githubusercontent.com/59824171/74880547-7403f080-5391-11ea-8ed4-996f3bc409b8.png)
+![Untitled Diagram (2) (1) (1)](https://user-images.githubusercontent.com/59824171/75664148-006ab900-5c98-11ea-9b93-d66eb61bf676.jpg)
+
 
 # Integration
 ## Sub system 1:Play music(music player)

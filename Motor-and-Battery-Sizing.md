@@ -24,9 +24,9 @@
 |Display|40|1|40
 |LDR sensor|5|3|15|
 Speaker|2|1|400
-Neopixel LED|60|20|1200
-| | | |1970
+Neopixel LED|30|20|600
+| | | |370
 * Battery Requirement= current drawn * time
-                      = 1970 mA * 3hours
-                      = 5.9 Ah
-* Battery size required is 9-12volts, 5.9 Ah 
+                      = 1370 mA * 3hours
+                      = 4.1 Ah
+* Battery size required is 9-12volts, 4.1 Ah 

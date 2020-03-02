@@ -20,7 +20,7 @@
 |PIR Sensor|40|4|160
 |DC motor|300|1|100 
 |Bluetooth module|30 |1|30 
-|Sound senosr|5|1|5|
+|Sound sensor|5|1|5|
 |Display|40|1|40
 |LDR sensor|5|3|15|
 Speaker|2|1|400

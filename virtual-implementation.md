@@ -47,6 +47,11 @@
 |Material interaction|  0   | 0  |
 |Spatial interaction|  0   |   1 |
 
+## 3-D Model
+
+![](![3d 1](https://user-images.githubusercontent.com/60101941/79462806-9faff980-8015-11ea-8f98-e10833f4d8fe.png))
+
+![](![3d 2](https://user-images.githubusercontent.com/60101941/79462857-b5bdba00-8015-11ea-9f97-3f96c47cc678.png))
 
 
 
@@ -55,4 +60,4 @@
 
 
 
-                  
+                 

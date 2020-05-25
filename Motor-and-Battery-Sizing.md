@@ -25,7 +25,7 @@
 |LDR sensor|5|3|15|
 Speaker|2|1|400
 Neopixel LED|30|20|600
-| | | |370
+| | | |1370
 * Battery Requirement= current drawn * time
                       = 1370 mA * 3hours
                       = 4.1 Ah

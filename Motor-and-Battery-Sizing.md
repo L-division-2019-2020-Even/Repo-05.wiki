@@ -6,7 +6,7 @@
   * Radius = 20mm
   * Force = 7.84 N
   * Torque = 0.784 N-m = 8 kg-cm
-  * Net torque= torque * Factor of saftey(1.5)=
+  * Net torque= torque * Factor of safety(1.5)=
                  12 kg-cm
 
   Therefore we require a motor with minimum 10  rpm. 
